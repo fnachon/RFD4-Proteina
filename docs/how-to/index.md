@@ -13,7 +13,8 @@ the model at all yet.
   </a>
   <a class="wf-card" href="apple-silicon.html">
     <span class="wf-card-title">Apple Silicon (MPS)</span>
-    <span class="wf-card-body">Install, device and precision behaviour, and the CPU parity check.</span>
+    <span class="wf-card-body">Install, device and precision behaviour, CPU parity check, and the
+    refolding oracles that run on a Mac.</span>
   </a>
   <a class="wf-card" href="cookbook.html">
     <span class="wf-card-title">Cookbook</span>
